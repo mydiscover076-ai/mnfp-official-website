@@ -1,0 +1,7 @@
+{
+  "name": "MNFP AI Business Ecosystem",
+  "description": "A high-end business ecosystem app featuring AI-powered chat, luxury product shopping, and live business streaming with a premium glassmorphism aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
